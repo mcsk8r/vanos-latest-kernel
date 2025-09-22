@@ -28,6 +28,17 @@ stages:
     source:
       packages:
       - vim
+      - linux-image-amd64
+      - onedriver
+      - fastfetch
+      - papirus-icon-theme
+      - solaar
+      - nextcloud-desktop
+      - nautilus-nextcloud
+      - gnome-tweaks
+      - breeze-cursor-theme
+      - gparted
+      - ffmpegthumbnailer
 
   - name: example-commands # Sample module demonstrating the Shell module with custom commands
     type: shell
